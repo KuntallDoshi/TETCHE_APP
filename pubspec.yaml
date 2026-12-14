@@ -1,0 +1,48 @@
+name: tetche
+description: "Tetche — people around you, right now."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.0+2
+  dio: ^5.11.1
+  firebase_auth: '>=6.2.0 <7.0.0'
+  firebase_core: '>=4.5.0 <5.0.0'
+  firebase_messaging: '>=16.0.0 <17.0.0'
+  geolocator: ^14.0.2
+  google_mlkit_face_detection: ^0.14.0
+  image: ^4.13.1
+  image_picker: ^1.2.4
+  path_provider: ^2.1.6
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tetche-app-icon.png
+    - assets/tetche-wordmark-dark-mode.png
+    - assets/tetche-wordmark-light-accent.png
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit-Regular.ttf
+          weight: 400
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/tetche-app-icon.png
+  adaptive_icon_background: "#2B3CFF"
+  adaptive_icon_foreground: assets/tetche-app-icon.png
+  remove_alpha_ios: true

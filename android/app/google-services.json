@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842300485243",
+    "project_id": "tetche-865be",
+    "storage_bucket": "tetche-865be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842300485243:android:f1a7220e8e5e13d87c3cde",
+        "android_client_info": {
+          "package_name": "com.tetche.tetche"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6NZmcx5RZNMiYvPLitCFNd8DuidlPZtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
